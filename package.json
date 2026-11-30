@@ -5,17 +5,23 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "tsc -b && vite build",
+    "build": "tsc -b && vite build && node scripts/prerender.mjs",
     "preview": "vite preview",
-    "server": "node server/index.js"
+    "images:optimize": "node scripts/optimize-images.mjs",
+    "audit:lighthouse": "node scripts/lighthouse-audit.mjs",
+    "audit:delivery": "node scripts/audit-delivery.mjs",
+    "server": "node server/index.js",
+    "test": "node --test server/contact.test.js src/site/readiness.test.mjs src/site/serviceFaqs.test.mjs"
   },
   "dependencies": {
+    "@lucasmarkes/hairline": "0.5.1",
     "@vitejs/plugin-react": "latest",
     "canvas-confetti": "^1.9.4",
     "dotenv": "^18.0.3",
     "express": "latest",
     "lucide-react": "^1.47.0",
     "nodemailer": "^10.0.10",
+    "pdf-lib": "1.17.1",
     "react": "latest",
     "react-dom": "latest",
     "typescript": "latest",
@@ -24,6 +30,9 @@
   "devDependencies": {
     "@types/canvas-confetti": "^1.9.0",
     "@types/react": "latest",
-    "@types/react-dom": "latest"
+    "@types/react-dom": "latest",
+    "lighthouse": "^13.6.0",
+    "playwright": "^1.65.1",
+    "sharp": "^0.35.5"
   }
 }

@@ -1,8 +1,115 @@
 {
-  "rewrites": [
+  "headers": [
     {
-      "source": "/(.*)",
-      "destination": "/index.html"
+      "source": "/assets/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    },
+    {
+      "source": "/videos/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=86400, stale-while-revalidate=604800"
+        }
+      ]
+    },
+    {
+      "source": "/fonts/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=86400, stale-while-revalidate=604800"
+        }
+      ]
     }
-  ]
+  ],
+  "redirects": [
+    {
+      "source": "/services/ai-engineering",
+      "destination": "/services#ai-engineering",
+      "permanent": true
+    },
+    {
+      "source": "/services/ai-agents",
+      "destination": "/services#ai-agents",
+      "permanent": true
+    },
+    {
+      "source": "/services/automation",
+      "destination": "/services#automation",
+      "permanent": true
+    },
+    {
+      "source": "/services/product-studio",
+      "destination": "/services#product-studio",
+      "permanent": true
+    },
+    {
+      "source": "/services/ai-strategy",
+      "destination": "/services#ai-strategy",
+      "permanent": true
+    },
+    {
+      "source": "/services/data-knowledge",
+      "destination": "/services#data-knowledge",
+      "permanent": true
+    },
+    {
+      "source": "/services/voice-ai",
+      "destination": "/services#voice-ai",
+      "permanent": true
+    },
+    {
+      "source": "/services/ai-care",
+      "destination": "/services#ai-care",
+      "permanent": true
+    },
+    {
+      "source": "/services/dedicated-pods",
+      "destination": "/services#dedicated-pods",
+      "permanent": true
+    },
+    {
+      "source": "/services/ai-workshops",
+      "destination": "/services#ai-workshops",
+      "permanent": true
+    },
+    {
+      "source": "/products",
+      "destination": "/case-studies",
+      "permanent": true
+    },
+    {
+      "source": "/products/skill2success",
+      "destination": "/case-studies/skill2success",
+      "permanent": true
+    },
+    {
+      "source": "/products/aivico-ai",
+      "destination": "/case-studies/aivico-ai",
+      "permanent": true
+    },
+    {
+      "source": "/products/creston-biz",
+      "destination": "/case-studies/creston-biz",
+      "permanent": true
+    },
+    {
+      "source": "/en",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/en/:path*",
+      "destination": "/:path*",
+      "permanent": true
+    }
+  ],
+  "cleanUrls": true,
+  "trailingSlash": false
 }

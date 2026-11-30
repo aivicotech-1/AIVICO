@@ -1,0 +1,14 @@
+// Editorial organization of the recovered brief: Build lines, personas and Plan/Build/Run.
+// Timings belong to engagement models, not a new promise for an individual service.
+export const serviceDetails: Record<string, { problems: string[]; system: string[]; plans: string[]; project?: string }> = {
+  'ai-engineering': { problems: ['Adding AI to an existing product', 'Making business knowledge searchable', 'Moving an AI pilot into production'], system: ['Knowledge & data', 'LLM integration & APIs', 'Application', 'Evaluations & monitoring'], plans: ['Discover', 'Launch', 'Build', 'Care'] },
+  'ai-agents': { problems: ['Manual lead qualification', 'Repeated support requests', 'Multi-step back-office work'], system: ['Task', 'Agent', 'Tools & APIs', 'Human approval'], plans: ['Discover', 'Launch', 'Build', 'Care'], project: 'aivico-ai' },
+  automation: { problems: ['Manual document processing', 'Disconnected CRM and ERP workflows', 'Repetitive reporting and inbox triage'], system: ['Documents & email', 'Integration workflow', 'CRM & ERP', 'Reporting'], plans: ['Discover', 'Launch', 'Build', 'Care'] },
+  'product-studio': { problems: ['Launching an AI-native MVP', 'Connecting AI backends to usable interfaces', 'Building internal tools or a marketing website'], system: ['UX & UI', 'App or website', 'APIs & integrations', 'AI backend'], plans: ['Discover', 'Launch', 'Build', 'Care'], project: 'skill2success' },
+  'ai-strategy': { problems: ['Choosing where AI can help', 'Establishing an ROI baseline', 'Prioritising a roadmap'], system: ['Opportunity map', 'ROI model', 'Architecture', 'Roadmap'], plans: ['Discover'] },
+  'data-knowledge': { problems: ['Bringing documents into AI systems', 'Preparing and cleaning data', 'Building knowledge search'], system: ['Document ingestion', 'Data cleaning', 'Knowledge base', 'Search & analytics'], plans: ['Discover', 'Launch', 'Build'] },
+  'voice-ai': { problems: ['Handling phone enquiries', 'Supporting customers on WhatsApp', 'Managing bookings and follow-ups'], system: ['Phone or WhatsApp', 'Agent', 'Booking & follow-up', 'Human oversight'], plans: ['Discover', 'Launch', 'Build', 'Care'] },
+  'ai-care': { problems: ['Monitoring production AI', 'Keeping models and prompts up to date', 'Tuning operating costs'], system: ['Monitoring', 'Evaluations', 'Model & prompt updates', 'Cost tuning'], plans: ['Care'] },
+  'dedicated-pods': { problems: ['Adding AI engineering capacity', 'Embedding engineers in a product team', 'Supporting ongoing product delivery'], system: ['Product team', 'Embedded AI engineers', 'Ongoing delivery'], plans: ['Team'] },
+  'ai-workshops': { problems: ['Building team AI skills', 'Planning team workshops', 'Turning learning into usable playbooks'], system: ['Training', 'Team workshops', 'Playbooks'], plans: [] },
+};

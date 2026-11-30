@@ -1,0 +1,66 @@
+/* Brief-led homepage: conceptual diagrams, documented plans, visitor-entered data. */
+.business-problems .section-heading { margin-bottom: 36px; }
+.business-problem-icon { display: block; color: var(--accent); margin: 2px 0 24px; }
+.business-problems .problem-grid h3 { max-width: 310px; font-size: 1.4rem; line-height: 1.3; }
+.business-problems .problem-grid p { line-height: 1.8; }
+@media (min-width: 481px) and (max-width: 760px) { .business-problems .problem-grid { grid-template-columns: 1fr; gap: 28px; } }
+.workflow-showcase{background:var(--surface);border-block:1px solid var(--line)}
+.showcase-heading{display:grid;grid-template-columns:1.2fr 1fr;gap:70px;align-items:end;margin-bottom:40px}
+.showcase-heading>div>p{font-size:1rem;max-width:420px}
+.workflow-switch{display:inline-flex;padding:4px;border:1px solid var(--line);border-radius:40px;margin-top:24px;background:var(--bg)}
+.workflow-switch button{border:0;background:transparent;padding:10px 28px;border-radius:30px;font-size:.875rem;transition:background .25s,color .25s}
+.workflow-switch button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.workflow-canvas{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:30px 35px;overflow:hidden}
+.workflow-caption{display:flex;justify-content:space-between;gap:20px;font-size:.85rem;color:var(--muted)}
+.workflow-caption strong{font-weight:500;color:var(--ink)}
+.workflow-drawing{min-height:255px;display:grid;align-items:center}
+.manual-chain{position:relative;display:grid;grid-template-columns:repeat(9,1fr);gap:22px;align-items:center;padding:30px 0}
+.manual-connectors{position:absolute;inset:0;width:100%;height:100%;fill:none;stroke:var(--muted);stroke-width:1;stroke-dasharray:4 6;opacity:.45}
+.manual-node{position:relative;aspect-ratio:.8;background:var(--visual-bg);border:1px solid var(--line);border-radius:8px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;box-shadow:0 5px 0 var(--surface);animation:workflow-arrive .5s both;animation-delay:var(--node-delay)}
+.manual-node:nth-of-type(even){transform:translateY(-15px) rotate(-4deg)}
+.manual-node:nth-of-type(3n){transform:translateY(12px) rotate(4deg)}
+.manual-node svg{width:30px;height:30px;color:var(--muted)}
+.manual-node span{font-family:monospace;font-size:.7rem;color:var(--muted)}
+.automated-chain{display:grid;grid-template-columns:1fr 50px 1fr 50px 1fr;align-items:center;position:relative;padding:30px 0 70px;animation:workflow-arrive .45s both}
+.automated-chain>div:not(.human-gate){padding:24px 15px;background:var(--visual-bg);border:1px solid color-mix(in srgb,var(--accent) 35%,var(--line));border-radius:12px;display:flex;align-items:center;justify-content:center;gap:14px}
+.automated-chain strong{font-size:1rem;font-weight:500}.automated-chain svg{color:var(--accent);width:25px;height:25px}
+.flow-connector{height:1px;background:var(--accent);position:relative}.flow-connector::after{content:'';position:absolute;width:5px;height:5px;border-radius:50%;background:var(--accent);top:-2px;left:45%}
+.human-gate{position:absolute;bottom:8px;left:50%;translate:-50% 0;display:flex;align-items:center;gap:9px;background:var(--card);padding:8px 16px;border:1px solid var(--line);border-radius:30px;font-size:.8rem;white-space:nowrap}
+.human-gate::before{content:'';position:absolute;bottom:100%;left:50%;height:20px;width:1px;background:var(--accent)}
+.human-gate svg{width:17px;height:17px}
+.workflow-footnote{border-top:1px solid var(--line);padding-top:22px;display:flex;gap:20px;justify-content:space-between;align-items:center;font-size:.75rem;color:var(--muted)}
+.workflow-footnote .text-link{font-size:.85rem;white-space:nowrap}
+@keyframes workflow-arrive{from{opacity:0;translate:0 12px}to{opacity:1;translate:0 0}}
+.journey-selector{display:grid;grid-template-columns:repeat(4,1fr);margin-top:45px;position:relative}
+.journey-selector::before{content:'';position:absolute;top:10px;left:12%;right:12%;height:1px;background:var(--line)}
+.journey-selector button{border:0;background:transparent;display:flex;flex-direction:column;align-items:center;padding:0 10px 28px;position:relative;gap:9px;color:var(--muted)}
+.journey-marker{width:21px;height:21px;background:var(--bg);border:1px solid var(--muted);border-radius:50%;position:relative;margin-bottom:12px;transition:background .25s,box-shadow .25s}
+.journey-selector button[aria-pressed=true] .journey-marker{background:var(--accent);border-color:var(--accent);box-shadow:0 0 0 6px color-mix(in srgb,var(--accent) 10%,transparent)}
+.journey-selector button[aria-pressed=true]{color:var(--ink)}
+.journey-selector strong{font-size:1.15rem;font-weight:500}.journey-selector button>span:last-child{font-size:.8rem}
+.journey-detail{display:grid;grid-template-columns:1.25fr 1fr;border:1px solid var(--line);border-radius:22px;overflow:hidden;background:var(--card)}
+.journey-plan{padding:40px}.journey-plan h3{font-size:clamp(1.8rem,3vw,2.7rem);max-width:450px}.journey-plan p{margin-top:22px;font-size:1rem}.journey-plan .text-link{margin-top:26px}
+.journey-deliverables{padding:40px;background:var(--visual-bg);border-left:1px solid var(--line)}
+.journey-duration{display:block;font-size:2.6rem;letter-spacing:-.05em;font-weight:500;line-height:1.2}.journey-deliverables>p{margin-top:12px;font-size:.875rem}
+.journey-deliverables ul{list-style:none;padding:0;margin:25px 0 0;display:grid;gap:12px}.journey-deliverables li{display:flex;gap:12px;align-items:center;font-size:.9rem}.journey-deliverables svg{color:var(--accent)}
+.journey-team{font-size:.875rem;margin-top:25px}.journey-team a{text-decoration:underline;text-underline-offset:4px;color:var(--ink)}
+.planning-board{display:grid;grid-template-columns:1fr 1fr;border:1px solid var(--line);border-radius:22px;overflow:hidden;scroll-margin-top:20px}
+.planning-inputs{padding:35px;background:var(--card)}
+.planning-inputs>div{display:grid;gap:22px}.planning-inputs label{display:grid;grid-template-columns:1fr 145px;align-items:center;gap:22px;font-size:.9rem}.planning-inputs input{width:100%;min-width:0;border:1px solid var(--line);background:var(--bg);border-radius:8px;padding:13px;color:var(--ink);font-size:.9rem}.planning-inputs>.small{margin-top:28px}
+.planning-result{background:var(--visual-bg);padding:35px;display:flex;flex-direction:column;justify-content:center;border-left:1px solid var(--line)}
+.planning-result output{font-size:clamp(2.4rem,4.3vw,4rem);letter-spacing:-.05em;line-height:1.2;overflow-wrap:anywhere;font-variant-numeric:tabular-nums}
+.planning-result p{font-size:.9rem;min-height:48px;margin:22px 0 26px;max-width:340px}.planning-result .button{align-self:start}
+.readiness-invitation{display:flex;align-items:center;justify-content:space-between;gap:30px;margin-top:30px;padding:30px 0;border-bottom:1px solid var(--line)}
+.readiness-invitation h3{font-size:1.3rem}.readiness-invitation p{font-size:.9rem;margin-top:12px}.readiness-invitation .text-link{flex-shrink:0}
+.calculator-invitation{border-top:1px solid var(--line);padding:40px 0;display:flex;align-items:center;justify-content:space-between;gap:30px}.calculator-invitation h2{font-size:1.8rem}
+.concept-project .project-concept{position:relative;min-width:0}.project-concept>.engineering-visual{height:100%;border:0;border-radius:0;display:flex;align-items:center}.project-concept .figure-stage{width:100%}
+.concept-label{position:absolute;bottom:16px;left:20px;font-size:.7rem;color:var(--muted);pointer-events:none}
+.concept-project .project-card-body{display:flex;flex-direction:column;justify-content:center;align-items:start}.concept-project .project-card-body .text-link{margin-top:25px}
+.learning-product{--visual-bg:#eef2f9}.learning-product h1,.learning-product h3{color:var(--accent)}
+[data-theme=dark] .learning-product{--visual-bg:#151d2a}
+.project-story-hero>.engineering-visual{min-width:0}.scope-heading{margin-top:25px!important}
+.why-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media(max-width:1000px){.showcase-heading{gap:35px}.manual-chain{gap:12px}.workflow-canvas{padding:25px}.journey-plan,.journey-deliverables{padding:30px}.planning-inputs,.planning-result{padding:25px}.planning-inputs label{grid-template-columns:1fr;gap:8px}.planning-inputs input{max-width:100%}.automated-chain{grid-template-columns:1fr 25px 1fr 25px 1fr}.automated-chain>div:not(.human-gate){flex-direction:column;gap:12px}.why-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:760px){.showcase-heading{grid-template-columns:1fr;gap:25px}.showcase-heading h2{font-size:2.3rem}.workflow-caption{font-size:.8rem}.manual-chain{grid-template-columns:repeat(3,1fr);max-width:360px;margin:auto;gap:15px 25px;padding:30px 20px}.manual-node{aspect-ratio:1.15;gap:5px}.manual-node svg{width:24px;height:24px}.manual-connectors{display:none}.automated-chain{grid-template-columns:1fr;padding-bottom:0;justify-items:stretch;max-width:350px;margin:auto;width:100%}.automated-chain>div:not(.human-gate){flex-direction:row;padding:20px}.flow-connector{height:25px;width:1px;justify-self:center}.flow-connector::after{left:-2px;top:45%}.human-gate{position:relative;left:auto;bottom:auto;translate:none;justify-self:center;margin-top:25px}.workflow-footnote{align-items:start;flex-direction:column;gap:12px}.workflow-drawing{min-height:330px}.journey-detail,.planning-board{grid-template-columns:1fr}.journey-deliverables,.planning-result{border-left:0;border-top:1px solid var(--line)}.journey-plan,.journey-deliverables{padding:28px}.journey-deliverables{display:grid;grid-template-columns:1fr 1fr;gap:8px 20px}.journey-deliverables ul{margin:0;grid-column:2;grid-row:1/3}.journey-duration{font-size:2rem}.journey-deliverables>p{margin:0}.journey-selector{margin-top:30px}.journey-selector strong{font-size:1rem}.journey-selector button>span:last-child{font-size:.72rem}.planning-inputs label{grid-template-columns:1fr 140px}.planning-result output{font-size:3rem}.planning-result p{min-height:0}.readiness-invitation,.calculator-invitation{display:block}.readiness-invitation .text-link,.calculator-invitation .text-link{margin-top:20px}.project-card.concept-project{grid-template-columns:1fr 1fr}.concept-project .project-card-body{padding:22px}.concept-label{font-size:.6rem;left:12px;bottom:10px}}
+@media(max-width:480px){.workflow-canvas{padding:22px 16px}.workflow-caption{display:grid;gap:7px}.workflow-drawing{min-height:350px}.journey-selector{gap:4px}.journey-selector button{padding-inline:0}.journey-selector strong{font-size:.875rem}.journey-selector button>span:last-child{font-size:.65rem}.journey-deliverables{display:block}.journey-deliverables>p{margin-top:12px}.journey-deliverables ul{margin-top:24px}.planning-inputs label{grid-template-columns:1fr}.planning-inputs,.planning-result{padding:25px}.planning-result .button{font-size:.8rem;padding-inline:18px}.why-grid{grid-template-columns:1fr}.project-card.concept-project{display:block}.project-concept .figure-stage{max-height:275px;overflow:hidden}.project-concept .figure-stage>div{max-width:350px;margin:auto}.concept-label{bottom:15px;left:20px;font-size:.65rem}}
+@media(prefers-reduced-motion:reduce){.manual-node,.automated-chain{animation:none}.manual-node:nth-of-type(even),.manual-node:nth-of-type(3n){transform:none}}

@@ -1,0 +1,42 @@
+/* Keep the existing effects while making the initial content readable sooner. */
+.hero .hero-description {
+  animation-duration: .4s;
+  animation-delay: 0s;
+  animation-fill-mode: backwards;
+}
+/* The primary explanatory copy must be readable from the first paint. Keep its
+   entrance movement without withholding it behind opacity/blur animation. */
+.hero .hero-description { animation-name: hero-copy-in; }
+@keyframes hero-copy-in {
+  from { transform: translateY(20px); }
+  to { transform: translateY(0); }
+}
+/* Reserve the library's 5:4 ratio before it loads. The existing 230px cap still
+   applies, while narrower phones keep their original proportional height. */
+@media (max-width: 480px) {
+  .home-page .service-grid .figure-stage { aspect-ratio: 5 / 4; }
+}
+
+/* Skip initial layout/paint of distant sections. As its padding enters the
+   screen, scrollMotion permanently restores ordinary layout and overflow, so
+   card shadows, focus rings and all interactions keep their original design. */
+@supports (content-visibility: auto) {
+  .home-page > section:not(.hero):not(.section-rendered),
+  .home-page + footer:not(.section-rendered) {
+    content-visibility: auto;
+    contain-intrinsic-block-size: auto 800px;
+  }
+  @media (max-width: 760px) {
+    .home-page > section:not(.hero):not(.section-rendered),
+    .home-page + footer:not(.section-rendered) { contain-intrinsic-block-size: auto 1200px; }
+  }
+  /* Native fragment navigation and printing must use exact document geometry,
+     including when JavaScript is unavailable. */
+  html:has(:target) .home-page > section,
+  html:has(:target) .home-page + footer,
+  .home-page > section:focus-within,
+  .home-page + footer:focus-within { content-visibility: visible !important; }
+  @media print {
+    .home-page > section, .home-page + footer { content-visibility: visible !important; }
+  }
+}

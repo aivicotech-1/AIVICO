@@ -1,0 +1,8 @@
+.resource-intro { max-width: 860px; padding: 155px 0 58px; }
+.resource-intro h1 { font-size: clamp(2.6rem, 5.1vw, 4.7rem); line-height: 1.06; margin-bottom: 24px; }
+.resource-intro > p { max-width: 690px; font-size: 1.08rem; line-height: 1.75; margin-bottom: 18px; }
+.resource-intro > .text-link { margin-bottom: 30px; }
+.blog-article .resource-intro .guide-meta { margin-bottom: 20px; }
+@media(max-width: 650px) {
+  .resource-intro { padding: 120px 0 35px; }
+}

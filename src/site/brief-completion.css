@@ -1,0 +1,25 @@
+/* New document-backed content reuses the site's existing colors, type and controls. */
+.project-filters { display: flex; flex-wrap: wrap; align-items: end; gap: 18px; margin-bottom: 20px; }
+.project-filters label { display: grid; gap: 8px; flex: 1 1 190px; font-size: .875rem; }
+.project-filters select { width: 100%; min-height: 44px; padding: 10px 14px; border: 1px solid var(--line); border-radius: 8px; background: var(--card); color: var(--ink); font: inherit; }
+.project-filters button { min-height: 44px; color: var(--ink); background: transparent; }
+.project-count { margin-bottom: 24px; }
+.lead-capture form { display: grid; gap: 14px; }
+.lead-capture h3 { font-size: 1.35rem; margin: 0; }
+.lead-capture p { margin: 0; }
+.lead-capture input[type=email] { width: 100%; min-height: 44px; border: 1px solid var(--line); border-radius: 8px; padding: 12px; background: var(--bg); color: var(--ink); font: inherit; font-size: 1rem; }
+.lead-capture .lead-consent { display: flex; align-items: flex-start; gap: 12px; font-size: .875rem; line-height: 1.6; color: var(--muted); }
+.lead-consent input { width: 20px; height: 20px; flex: 0 0 20px; margin-top: 3px; accent-color: var(--ink); }
+.lead-consent a { text-decoration: underline; }
+.lead-capture .button { justify-self: start; }
+.planning-follow-up { margin-top: 22px; border-bottom: 1px solid var(--line); padding-bottom: 22px; }
+.planning-follow-up summary { cursor: pointer; min-height: 44px; padding: 12px 0; font-size: .9rem; }
+.planning-follow-up .lead-capture { max-width: 620px; padding-block: 15px; }
+.use-case-need { font-size: 1.35rem; line-height: 1.4; }
+.service-detail-content > ul:not(.service-flow) { padding-inline-start: 20px; line-height: 1.8; }
+.service-detail-content > p { margin-block: 15px; }
+.service-detail-content > ul a { text-decoration: underline; text-underline-offset: 3px; }
+.use-case-links { display: flex; flex-wrap: wrap; gap: 14px 25px; margin-top: 28px; }
+.resource-links { display: flex; flex-wrap: wrap; gap: 14px 25px; margin-top: 20px; }
+.final-cta .resource-links { justify-content: center; }
+@media (max-width: 480px) { .project-filters label { flex-basis: 100%; } }

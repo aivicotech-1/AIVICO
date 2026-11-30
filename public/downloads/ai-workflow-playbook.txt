@@ -1,0 +1,75 @@
+AIVICO TECH — AI WORKFLOW PLANNING PLAYBOOK
+
+A practical worksheet based on AIVICO Tech's Plan, Build, Run approach.
+Fill this in for one workflow and bring it to a strategy conversation.
+Use your own figures. No example here represents a measured client result.
+
+1. NAME THE WORK
+What would you like to automate or build?
+Workflow: ___________________________________________________________
+Team / owner: _______________________________________________________
+Current tools (CRM, ERP, email, documents or another system): _________
+_____________________________________________________________________
+
+2. MAP THE CURRENT PROCESS
+List the manual steps, the people involved and the points where
+information passes between tools.
+Steps: ______________________________________________________________
+_____________________________________________________________________
+_____________________________________________________________________
+Where does work slow down, repeat or need correction? _________________
+_____________________________________________________________________
+
+3. ESTABLISH A BASELINE
+Choose the measures that fit the work: hours, cost, error rate or revenue.
+Hours per person per week: ______  People doing the task: ______
+Hourly cost (USD): ______
+Annual labour-time value = hours x people x hourly cost x 52 weeks.
+Other baseline measure and its source: _______________________________
+_____________________________________________________________________
+This value is a baseline for discussion, not a project price or a
+guarantee that all of this time or cost will be saved.
+
+4. IDENTIFY DATA AND HUMAN OVERSIGHT
+Information the workflow needs: _____________________________________
+Where that information is held: _____________________________________
+Data owner and permissions to discuss: _______________________________
+Where should a person review or approve an action? ___________________
+_____________________________________________________________________
+Questions about data handling, model hosting or ownership: ____________
+_____________________________________________________________________
+
+5. CHOOSE A FOCUSED STARTING POINT
+One use case to explore first: ______________________________________
+What should a proof of value demonstrate? ____________________________
+How will you compare it with the baseline? ___________________________
+Systems or teams involved: __________________________________________
+
+6. UNDERSTAND THE ENGAGEMENT OPTIONS
+Discover — 1–2 weeks: opportunity map, ROI model, architecture and roadmap.
+Fixed fee, credited if you continue.
+Launch — 2–4 weeks: a fixed-scope proof of value on your own data.
+Fixed price.
+Build — 1–4 months: the production system or product and integrations.
+Paid per milestone.
+Care — monthly: monitoring, evaluations, model/prompt updates and cost tuning.
+Monthly plan.
+Team — 3+ months: embedded AI engineers for product companies.
+Monthly, per engineer.
+Amounts and the right scope are discussed with the team.
+
+7. PREPARE FOR PRODUCTION
+Discuss evaluations, monitoring, guardrails and human-in-the-loop
+controls alongside the backend, integrations and interface.
+Questions for the engineering team: _________________________________
+_____________________________________________________________________
+
+8. TAKE THE NEXT STEP
+Book a 30-minute AI strategy call: https://aivico.com/book
+Check your readiness: https://aivico.com/ai-check
+Explore documented projects: https://aivico.com/case-studies
+Contact: info@aivicotech.com
+
+About this guide: an editorial planning worksheet drawn from the supplied
+AIVICO Tech website strategy brief. It is not an assessment of your
+business, a quotation, a contract or a promise of results.

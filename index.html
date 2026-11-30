@@ -3,27 +3,35 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="Aivico Tech is a premier software engineering & AI studio. We architect intelligent systems, mission-critical cloud backends, and high-performance digital products." />
-    <meta property="og:title" content="Aivico Tech | Enterprise Software Engineering & Autonomous AI Systems" />
-    <meta property="og:description" content="Architecting Next-Generation Software & Intelligent Systems for Industry Leaders." />
+    <meta name="description" content="AIVICO Tech designs, builds and runs production AI agents, automations and AI-native products. Start with a focused 2–4 week proof of value." />
+    <meta property="og:title" content="AI that runs your business | AIVICO Tech" />
+    <meta property="og:description" content="Production AI agents, automations and AI-native products. Plan, build and run with AIVICO Tech." />
     <meta property="og:type" content="website" />
     <link rel="canonical" href="https://aivico.com/" />
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2307090e'/%3E%3Cpath d='M8 24 L16 8 L24 24 L20 24 L16 16 L12 24 Z' fill='%2338bdf8'/%3E%3Ccircle cx='16' cy='11' r='2' fill='%2310b981'/%3E%3C/svg%3E" />
-    <title>AIVICO TECH | Enterprise Software Engineering & Autonomous AI Systems</title>
-  </head>
-  <body>
+    <link rel="preload" href="/fonts/Inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link id="logo-preload-dark" rel="preload" as="image" href="/src/images/AivicoTechLogo.png" fetchpriority="high" media="not all">
+    <link id="logo-preload-light" rel="preload" as="image" href="/src/images/AivicoTechLogoLight.png" fetchpriority="high" media="not all">
     <script>
       // Run synchronously before React renders to avoid theme flash on refresh
       try {
         var t = localStorage.getItem('aivico-theme');
         if (t === 'light' || t === 'dark') {
           document.documentElement.setAttribute('data-theme', t);
+        } else {
+          document.documentElement.setAttribute('data-theme', window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
         }
       } catch (e) {}
+      // Fetch only the header's chosen logo before the application bundle executes.
+      var isHome = /^\/(en\/?)?$/.test(window.location.pathname);
+      var darkLogo = isHome || document.documentElement.getAttribute('data-theme') === 'dark';
+      document.getElementById(darkLogo ? 'logo-preload-dark' : 'logo-preload-light').media = 'all';
     </script>
+    <link href="https://db.onlinewebfonts.com/c/8cb707a9b8a73f8a7403336b861c3074?family=BubbledotICG-FinePos" rel="stylesheet" media="print" onload="this.media='all'">
+    <link rel="preload" href="/fonts/GeistPixel-Circle.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2307090e'/%3E%3Cpath d='M8 24 L16 8 L24 24 L20 24 L16 16 L12 24 Z' fill='%2338bdf8'/%3E%3Ccircle cx='16' cy='11' r='2' fill='%2310b981'/%3E%3C/svg%3E" />
+    <title>AI that runs your business | AIVICO Tech</title>
+  </head>
+  <body>
     <div id="root"></div>
     <script type="module" src="/src/main.tsx"></script>
   </body>

@@ -1,2 +1,8 @@
-import { StrictMode } from 'react'; import { createRoot } from 'react-dom/client'; import './styles.css'; import './layout-updates.css'; import './motion.css'; import './service-cycle.css'; import App from './App';
-createRoot(document.getElementById('root')!).render(<StrictMode><App /></StrictMode>);
+import './site/styles';
+
+const root = document.getElementById('root')!;
+if (root.dataset.prerendered === 'true' && root.dataset.route === '/') {
+  void import('./site/homeRuntime').then(module => module.startHome());
+} else {
+  void import('./startReact').then(module => module.startReact());
+}

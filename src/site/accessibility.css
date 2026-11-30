@@ -1,0 +1,53 @@
+/* Reflow, keyboard focus and readable controls across both colour themes. */
+:where(main, .header-inner, .container, .studio-footer-grid) :where(section, article, div, nav, aside, form, fieldset) { min-width: 0; }
+main :where(h1, h2, h3, h4, p, a, summary, label, li) { overflow-wrap: anywhere; }
+:where(a, button, input, textarea, select, summary, [tabindex]):focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; }
+:where(a, button, input, textarea, summary, [tabindex]) { scroll-margin-block: 120px 24px; }
+.hero :focus-visible { outline-color: #fff; }
+.guide-card:focus-within { outline: 3px solid var(--accent); outline-offset: 4px; }
+.guide-card-link:focus-visible { outline-offset: -4px; }
+.mobile-menu { overflow-y: auto; }
+.mobile-menu :focus-visible { outline-offset: -2px; }
+.mobile-menu-top .icon-button { flex-shrink: 0; }
+.booking-card input, .booking-card textarea, .readiness-share input, .planning-inputs input { font-size: 1rem; }
+.booking-card label, .booking-card legend, .choice-chips button { font-size: .875rem; }
+.form-error { color: #a12929; }
+[data-theme='dark'] .form-error { color: #ffabab; }
+.booking-card .small, .booking-people > span { font-size: .8125rem; }
+.booking-card form, .readiness-share form { position: relative; }
+.engineering-visual figcaption { flex-wrap: wrap; }
+.engineering-visual figcaption button, .hero-bottom-line > button { min-height: 32px; }
+.hero { height: auto; min-height: max(760px, 100svh); max-height: none; }
+.hero-content { flex-shrink: 0; }
+.hero-bottom { flex-shrink: 0; }
+.hero-description { font-size: clamp(1rem, 1.3vw, 1.1875rem); }
+.hero-fact > span:last-child, .hero-bottom-line { color: #ddd; font-size: .8125rem; }
+.hero-bottom-line > button { color: #eee; }
+.hero-fact { min-height: 48px; }
+.studio-companion-toggle { width: 44px; height: 44px; opacity: 1; }
+@media (max-width: 760px) {
+  .hero { min-height: 100svh; }
+  .hero-content { padding-block: 40px; }
+  .header-actions .icon-button { min-width: 44px; min-height: 44px; }
+  .header-cta { min-height: 44px; }
+  .service-index a, .supporting-services a, .choice-chips button { min-height: 44px; display: inline-flex; align-items: center; }
+  .journey-selector { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 18px; }
+  .journey-selector::before { display: none; }
+  .journey-selector strong { font-size: 1rem; }
+  .journey-selector button > span:last-child { font-size: .875rem; }
+  .hero-facts { gap: 20px 12px; }
+  .hero-label { font-size: .8125rem; }
+  .hero-fact > span:last-child { font-size: .75rem; }
+  .hero-bottom-line { flex-wrap: wrap; font-size: .75rem; }
+  .quiet-link { min-height: 44px; font-size: .875rem; }
+}
+@media (max-width: 380px) {
+  .header-cta { display: none; }
+  .readiness-actions { align-items: stretch; flex-direction: column; }
+  .readiness-actions .button { width: 100%; }
+  .resource-intro h1 { font-size: clamp(2rem, 10vw, 2.6rem); }
+}
+@media (forced-colors: active) {
+  :where(.button, .icon-button, .readiness-options label, .choice-chips button) { border: 1px solid ButtonText; }
+  :where(.readiness-options label.is-selected, button[aria-pressed='true']) { outline: 2px solid Highlight; }
+}

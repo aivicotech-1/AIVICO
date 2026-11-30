@@ -1,1 +1,30 @@
-<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>https://aivico.com/</loc></url></urlset>
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://aivico.com/</loc></url>
+  <url><loc>https://aivico.com/services</loc></url>
+  <url><loc>https://aivico.com/solutions</loc></url>
+  <url><loc>https://aivico.com/case-studies</loc></url>
+  <url><loc>https://aivico.com/how-we-work</loc></url>
+  <url><loc>https://aivico.com/book</loc></url>
+  <url><loc>https://aivico.com/leadership</loc></url>
+  <url><loc>https://aivico.com/security</loc></url>
+  <url><loc>https://aivico.com/privacy</loc></url>
+  <url><loc>https://aivico.com/ai-check</loc></url>
+  <url><loc>https://aivico.com/solutions/sales</loc></url>
+  <url><loc>https://aivico.com/solutions/support</loc></url>
+  <url><loc>https://aivico.com/solutions/finance</loc></url>
+  <url><loc>https://aivico.com/solutions/hr</loc></url>
+  <url><loc>https://aivico.com/solutions/operations</loc></url>
+  <url><loc>https://aivico.com/case-studies/skill2success</loc></url>
+  <url><loc>https://aivico.com/case-studies/aivico-ai</loc></url>
+  <url><loc>https://aivico.com/case-studies/creston-biz</loc></url>
+  <url><loc>https://aivico.com/blog</loc></url>
+  <url><loc>https://aivico.com/blog/choose-your-first-ai-workflow</loc></url>
+  <url><loc>https://aivico.com/blog/what-shapes-an-ai-project-estimate</loc></url>
+  <url><loc>https://aivico.com/blog/from-ai-pilot-to-production</loc></url>
+  <url><loc>https://aivico.com/blog/ai-workflow-playbook</loc></url>
+  <url><loc>https://aivico.com/solutions/lead-qualification</loc></url>
+  <url><loc>https://aivico.com/solutions/invoice-processing</loc></url>
+  <url><loc>https://aivico.com/company/careers</loc></url>
+  <url><loc>https://aivico.com/company/partners</loc></url>
+</urlset>

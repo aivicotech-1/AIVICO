@@ -278,7 +278,7 @@ function SiteFooter({ theme }: { theme?: 'light' | 'dark' }) {
           <div className="footer-col">
             <h4>Contact</h4>
             <ul>
-              <li><a href="mailto:hello@aivico.com?subject=Aivico%20Tech%20Project%20Inquiry" className="footer-email-link" aria-label="Email Aivico Tech">hello@aivico.com ↗</a></li>
+              <li><a href="mailto:info@aivicotech.com?subject=Aivico%20Tech%20Project%20Inquiry" className="footer-email-link" aria-label="Email Aivico Tech">info@aivicotech.com ↗</a></li>
               <li>
                 <span style={{ color: 'var(--text-dim)', fontSize: '13px' }}>
                   NASTP (National Aerospace Science and Technology Park)<br />
@@ -958,11 +958,11 @@ export default function App() {
               <ul>
                 <li>
                   <a
-                    href="mailto:hello@aivico.com?subject=Aivico%20Tech%20Project%20Inquiry"
+                    href="mailto:info@aivicotech.com?subject=Aivico%20Tech%20Project%20Inquiry"
                     className="footer-email-link"
                     aria-label="Email Aivico Tech"
                   >
-                    hello@aivico.com ↗
+                    info@aivicotech.com ↗
                   </a>
                 </li>
                 <li>

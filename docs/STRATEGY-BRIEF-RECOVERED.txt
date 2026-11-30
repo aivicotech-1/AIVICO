@@ -1,0 +1,486 @@
+Source: AI Software House — Website Strategy Brief V3.docx
+Recovery: Original paragraph text extracted on 23 November 2026, recovered from this chat's command outputs on 29 November 2026. The .docx file itself is currently unavailable. Paragraphs 1–315 and the subsequent paragraphs were rejoined without rewriting. Embedded diagrams are not represented in this plain-text extraction; saved diagram images were recovered separately.
+
+AIVICO Tech — Website Strategy Brief
+Nov 22, 2026 · @Sensei
+Decisions to lock
+Position the agency as an applied-AI software house that ships production AI with measurable ROI, sold through a low-risk paid sprint and one clear call to action. The decisions below shape everything else; flip each to Locked as we agree, then we move to wireframes and copy.
+Market focus and the product line-up will be settled over time, in parallel with running the company. The copy is written to work for international buyers and can be tuned to a region later.
+Rule for this brief: nothing is taken from the current AIVICO Tech website unless you say so. So far you've cleared brand, proof, team and company details.
+#
+Decision
+My recommendation
+Status
+1
+Category
+Applied-AI software house: we build, ship and run AI in production
+Proposed
+2
+Primary buyer
+Founders and operations leaders at 10–500 person companies; CTOs second
+Proposed
+3
+Agency name
+AIVICO Tech (domain secured)
+Locked
+4
+Service-line names
+Plain names in navigation, branded names as page titles
+Proposed
+5
+Flagship offer
+Launch: a fixed-price, 2–4 week proof of value on the client's own data
+Proposed
+6
+Primary CTA
+Book a 30-minute AI strategy call, on every page
+Proposed
+7
+Pricing on site
+Show the five plans with "from" prices
+Proposed
+8
+Visual direction
+Engineered calm (Direction A in UX and UI), designed in both themes
+Proposed
+9
+Brand identity
+Keep the existing AIVICO Tech logo, colours and fonts
+Locked
+10
+Languages
+English, Arabic and Urdu, with right-to-left layouts for Arabic and Urdu
+Locked
+11
+Themes
+Light and dark themes with a toggle in the header
+Locked
+Positioning
+We sell outcomes from AI in production, not AI experiments. The AI agency market is crowded with chatbot resellers, no-code automation freelancers and strategy decks. The open space is a senior engineering partner that designs, builds and runs AI systems end to end, and proves ROI early.
+Positioning statement
+For founders and operations leaders at growing companies who need AI that actually runs inside their business, AIVICO Tech is an applied-AI software house that builds production-grade AI agents, automations, backends and AI-native products. Unlike dev shops that bolt on a chatbot or consultancies that stop at a roadmap, we ship working systems in weeks, measure the result, and keep them running.
+One-liner options
+AI that runs your business, not just your demos.
+We build AI agents and automations that pay for themselves.
+From manual work to autonomous workflows, in weeks.
+Differentiators (the reasons to choose us)
+Production, not prototypes. Every build ships with evaluations, monitoring, guardrails and human-in-the-loop controls.
+ROI first. Each engagement starts with a baseline (hours, cost, error rate, revenue) and reports against it.
+Full stack under one roof. AI backend, integrations, and the app or website people use: no hand-offs between vendors.
+Low-risk entry. A fixed-scope, fixed-price sprint proves value before any big commitment.
+Model-agnostic. We pick the right model and tools per job (OpenAI, Anthropic, Google, open-source) and avoid lock-in.
+Senior team, global delivery. Strong timezone overlap with UK, EU and GCC and part-overlap with the US, at a cost advantage. Frame it as a strength, not a discount.
+Brand voice
+Confident, plain and specific: numbers over adjectives ("cut invoice processing from 3 days to 4 hours").
+Warm, not corporate: "we" and "you", short sentences, no jargon without a plain explanation.
+Avoid: revolutionize, cutting-edge, unleash, game-changer, synergy, "AI-powered everything".
+Naming
+Use plain words in the navigation and branded names as page titles. Visitors scan menus for words they already know ("AI Agents", "Automation"). A clever name in the menu makes them stop and decode it. Branded names still work as product-like labels on the page itself and in proposals.
+Agency name: AIVICO Tech (locked, domain secured)
+Use "AIVICO Tech" in the logo, page titles and legal footer; "AIVICO" alone is fine in running copy after the first mention.
+The plan names can carry the brand in sales material (AIVICO Launch, AIVICO Care); on the site, the short names are enough.
+AIVICO.AI is also a product name. Give it its own sub-brand look (colour or icon) so visitors don't confuse the product with the agency.
+Service-line names
+Service line
+Menu label (plain)
+Branded page title (optional)
+What it covers
+AI backend services
+AI Engineering
+Core
+LLM integration, APIs, RAG, fine-tuning, model hosting, evals
+Agentic AI workflows
+AI Agents
+Agents
+Multi-step agents that use tools, decide and act, with human approval
+Business process automation
+Automation
+Flow
+End-to-end process automation across CRM, ERP, email and documents
+Apps and websites
+Product Studio
+Studio
+AI-native web and mobile apps, SaaS MVPs, high-conversion websites
+Own AI products
+Products
+Labs
+The agency's own SaaS products and experiments
+For apps and websites, "Product Studio" is my pick: it signals design plus engineering, and it's broader than "web dev". Alternatives: "AI-Native Apps", "Digital Products", "Interfaces", "Experience Lab".
+Suggested additions
+Service
+Menu label
+Branded title
+Why add it
+AI strategy and readiness
+AI Strategy
+Blueprint
+Paid entry point; turns curious leads into scoped projects
+Data and knowledge
+Data & Knowledge
+Knowledge
+Data pipelines, knowledge bases and search. Most AI projects stall on data
+Voice and chat agents
+Voice AI
+Voice
+Phone and WhatsApp agents for sales and support; high demand in GCC and South Asia
+AI operations and care
+AI Care
+Care
+Monthly retainer: monitoring, model updates, cost tuning. Recurring revenue
+Dedicated teams
+Dedicated Pods
+Pods
+Embedded AI engineers for product companies; steady utilisation
+Training and enablement
+AI Workshops
+Academy
+Team workshops and playbooks; strong lead generation with enterprises
+Brand, team and company details
+These come from the current website, which you cleared for use. The new site keeps this brand but follows the layout and direction locked in this brief.
+Brand
+Logo: the existing AIVICO wordmark with "TECH" beneath it, with light and dark versions.
+Fonts: Plus Jakarta Sans for all text; JetBrains Mono for small labels and code. Arabic and Urdu need their own fonts (see UX and UI).
+Colour role
+Dark theme
+Light theme
+Page background
+#07090E
+#F8FAFC
+Surface (cards, sections)
+#0D121C
+#F1F5F9
+Main text
+#F8FAFC
+#0F172A
+Muted text
+#94A3B8
+#475569
+Primary accent
+#38BDF8
+#2563EB
+Brand gradient (buttons, highlights)
+#38BDF8 → #3B82F6 → #6366F1
+#1D4ED8 → #2563EB → #0284C7
+Leadership
+Name
+Role
+Background
+Syed Ali Nauman Gilani
+Founding Member & Director
+Award-winning entrepreneur; founder and CEO of Skill2Success, founder of AIVICO Tech; director at Creston Business Services
+Zarmina Sanam
+Founding Member & Managing Director
+Award-winning entrepreneur with 18+ years across telecom, fintech, social learning and edtech; corporate trainer and startup mentor; director at Creston Business Services
+Proof: first case studies
+Project
+What it is
+Case study angle
+Skill2Success
+STEAM academy with courses in AI, coding, robotics, web development and cybersecurity, partnering with schools and institutions
+Website and LMS built end to end
+AIVICO.AI
+AI tutoring companions for education and corporate learning that adapt to each learner
+Own AI product: personal learning agents
+Creston Biz
+Business services platform: facility management, office operations, admin support and events
+Business portal website
+Still missing for strong case studies: numbers (learners, schools, users, time saved) and client testimonials.
+Company details
+Address: NASTP (National Aerospace Science and Technology Park), Delta-4, Office 4030, Abid Majeed Road, Lahore Cantt, Pakistan
+Phone and WhatsApp: +92 340 0071111
+Email: hello@aivico.com
+Domain: aivico.com
+Service architecture
+Group everything into a three-stage lifecycle (Plan, Build, Run) so buyers see one partner for the whole journey rather than a list of skills. Plan is the paid way in, Build holds the core service lines, and Run turns each project into recurring revenue.
+Stage
+Service lines
+Typical deliverables
+Plan
+AI Strategy, AI Workshops
+Opportunity map, ROI model, architecture, prioritised roadmap
+Build
+AI Engineering, AI Agents, Automation, Product Studio, Data & Knowledge, Voice AI
+Working systems in production, integrated with the client's tools
+Run
+AI Care, Dedicated Pods
+Monitoring, evals, model and prompt updates, cost tuning, new features
+Own products
+Products (Labs)
+AIVICO.AI, Skill2Success (website and LMS), Creston Biz Portal, Workflows; line-up to decide over time
+What sits inside each Build line (these become the sub-sections of each service page)
+AI Engineering: LLM app backends, RAG and knowledge search, fine-tuning, model hosting and routing, evals and observability, AI APIs for existing products.
+AI Agents: sales and lead-qualification agents, support agents, research and back-office agents, multi-agent workflows, human-approval steps, tool and API use.
+Automation: document processing (invoices, contracts, KYC), CRM and ERP workflows, reporting, email and inbox triage, integrations (n8n, Make, Zapier or custom code).
+Product Studio: AI-native web and mobile apps, SaaS MVPs, internal tools and dashboards, marketing websites, UX and UI design.
+Data & Knowledge: data pipelines, vector databases, document ingestion, data cleaning, analytics.
+Voice AI: inbound and outbound phone agents, WhatsApp agents, booking and follow-up.
+Engagement models: five simple plans
+Show them as cards along one path, Discover → Launch → Build → Care, with Team as a separate option for product companies. Each card carries a name, a one-line promise, who it's for, and a "from" price (amounts still to set). Highlight Launch as the most popular.
+Plan
+The promise
+Right for you if…
+Time
+Price
+Discover
+Find where AI will pay off
+You know AI matters but not where to start
+1–2 weeks
+Fixed fee, credited if you continue
+Launch (most popular)
+See it working on your own data
+You have one clear use case to prove
+2–4 weeks
+Fixed price
+Build
+Your full system or product, live
+You're ready to roll it out properly
+1–4 months
+Paid per milestone
+Care
+We keep it running and improving
+Your AI is live and must stay sharp
+Monthly
+Simple monthly plan
+Team
+Your own AI engineers, on demand
+You build products and need AI talent
+3+ months
+Monthly, per engineer
+Under the cards: "Not sure which fits? Book a free 30-minute call and we'll point you to the right plan."
+Audiences and personas
+Write for the business buyer first and the technical evaluator second. The founder or COO signs off on the money. The CTO can veto it, so each service page needs a short "For technical teams" block with stack, architecture and security details.
+Persona
+Job to be done
+Main fear
+Needs to see
+Likely entry page
+Founder or CEO (10–200 staff)
+Grow without growing headcount at the same rate
+Spending money on AI hype that does nothing
+ROI examples, cost, timeline, a call with a senior person
+Home, case studies
+COO or operations lead
+Remove manual, error-prone work from core processes
+Disrupting operations; staff pushback
+Before and after process maps, human-in-the-loop, rollout plan
+Automation, Solutions by function
+CTO or head of product
+Add AI features or capacity fast
+Poor code quality, security gaps, lock-in
+Architecture, stack, evals, code ownership, team profiles
+AI Engineering, How we work
+Sales or revenue leader
+Get more qualified meetings from the same team
+Bots that annoy prospects or hurt the brand
+Lead-qualification agent demo, CRM integration, conversion lift
+AI Agents, Solutions: Sales
+Customer support head
+Answer faster, around the clock, without a night shift
+Wrong answers to customers; losing the human touch
+Accuracy controls, hand-off to humans, resolution rate
+AI Agents, Voice AI
+Finance lead or CFO
+Cut cost and errors in invoices, reconciliation and reporting
+Wrong numbers; audit and compliance risk
+Accuracy rates, approval steps, audit trail, payback period
+Automation, Solutions: Finance
+Marketing or growth lead
+Produce and personalise more campaigns without more staff
+Generic, off-brand output
+Brand-voice controls, workflow examples, hours saved
+Automation, Blog
+HR or people lead
+Speed up hiring, onboarding and employee questions
+Bias; privacy of employee data
+Privacy approach, human review, onboarding examples
+Solutions: HR
+Education or training provider
+Launch or upgrade an LMS with AI tutors and auto-grading
+Low learner engagement; complex tech
+A live LMS example (Skill2Success), engagement features
+Product Studio, Case Studies
+Traditional SMB owner (clinic, real estate, retail, logistics)
+Save time on bookings, follow-ups and admin without tech skills
+Tools that are hard to use or maintain
+Plain outcomes, WhatsApp and voice demos, a monthly price
+Voice AI, Automation
+Enterprise innovation or digital lead
+Move AI pilots into production safely across departments
+Failing a security review; vendor risk
+Security and governance page, references, delivery process
+How we work, AI Strategy
+Startup founder
+Launch an AI-native MVP and raise or sell
+Slow delivery; a product that doesn't scale
+Speed, product design quality, shipped products
+Product Studio, Products
+Agency or partner (secondary)
+White-label AI delivery for their own clients
+Being undercut or poached
+Partner terms, NDA, white-label process
+Partners page (later)
+On the site, these personas map to Solutions pages by function (Sales, Support, Finance, HR, Operations) rather than a "Who we serve" list, so each visitor finds their own problem in one click.
+Sitemap
+Keep the header to six menu items plus one button, and put Company in the footer. Services gets a mega-menu: the four core lines with one-line descriptions, and the supporting lines in a smaller column.
+
+sitemap · 7 top-level sections
+Every menu item is its own page. The homepage is a short trailer: it shows a few highlights from most sections and links through to the full page.
+Menu item
+What it's for
+Its own pages
+On the homepage as
+Services
+What we build
+One page per service
+"What we build" cards
+Solutions
+The same services, described by the visitor's problem or industry ("AI for sales teams")
+One page per function or industry
+Not shown; reached from the menu and search
+Products
+Your own products: AIVICO.AI, Skill2Success, Creston Biz Portal, Workflows
+One page per product
+Proof strip under the hero
+Case Studies
+Case studies with results
+Index plus one page per case study
+"Case studies", 3 cards
+How we work
+Process, plans and pricing, security, FAQ
+One page
+Process, Plans and FAQ sections
+Blog
+Articles that answer buyer questions and bring search traffic
+Index plus one page per article
+"From the blog", latest 3 posts
+Blog replaces the earlier "Resources" item. Guides and free tools (ROI calculator, readiness check) can live inside the Blog until there are enough to earn their own menu item.
+Launch with Home, the four core service pages, How we work, three case studies, booking, and the Blog with 3–5 articles so it starts building search traffic. Solutions and the extra service pages can follow in phase two.
+User flows
+Not every visitor is ready to book, so each page offers three next steps sized to intent. Without the softer options, early-stage visitors leave without a trace.
+
+visitor journey · 3 intent paths
+The free AI check is a light lead magnet, kept separate from the paid Discover plan. Its results are shared on a call, so it also feeds the discovery call. Playbook downloads go into an email sequence that sends case studies and a booking link.
+Booking flow (the most important flow to get right)
+Click "Book a call": a modal or dedicated page opens, never a long contact form.
+Ask 4 fields: name, work email, company website, and "What would you like to automate or build?"
+Optional quick picks: budget range and timeline, as chips rather than dropdowns.
+Pick a time on an embedded calendar (Calendly or Cal.com), with the time zone detected automatically.
+Confirmation page: what happens next, who they'll meet (photo and name), and a relevant case study to read before the call.
+Automatic reminder emails, then the call, then a proposal within 2 working days.
+Secondary flows to design: Free AI check (a short form, then a scheduled results call), playbook download (email only, instant delivery), ROI calculator (result shown first, email asked after), careers application, and partner enquiry.
+UX principles and UI direction
+The site should show AI working, not just claim it, and stay calm and fast while doing so. Most AI agency sites look alike: dark backgrounds, purple gradients, floating 3D blobs. Clear structure and live proof will stand out more than more effects.
+UX principles
+Five-second clarity. Above the fold answers what we do, for whom, and what to do next.
+Show, don't tell. Use live demos, short screen recordings and before-and-after process visuals instead of stock imagery.
+Proof next to every claim. Each service section links to a case study with a real metric.
+One primary action per page. "Book a call" is always one click away; secondary actions are visually quieter.
+Progressive disclosure. Business language first, with technical depth in expandable "For technical teams" blocks.
+Short forms. Booking needs 3–4 fields; ask the rest on the call.
+Accessible by default. Meet WCAG 2.2 AA: contrast, keyboard navigation, visible focus, captions on video, respect reduced-motion settings.
+Fast. Aim for good Core Web Vitals: LCP under 2.5 s, INP under 200 ms, CLS under 0.1. Lazy-load demos and video.
+Mobile is not a fallback. LinkedIn traffic lands mostly on phones, so design hero, CTAs and case-study cards mobile-first.
+Languages: English, Arabic and Urdu
+A language switcher in the header (EN · عربي · اردو) that remembers the visitor's choice. Each language gets its own URL (/en, /ar, /ur) with hreflang tags, so search engines show the right version.
+Arabic and Urdu read right to left, so the whole layout mirrors: navigation, cards, arrows, step order and form fields. Build every component with start and end spacing from day one, not as a later fix.
+Fonts: a clean Arabic sans such as IBM Plex Sans Arabic or Noto Kufi Arabic; Noto Nastaliq Urdu for Urdu. Nastaliq needs about 1.8–2× line height and more room in buttons.
+Use native-speaker translation and review, not machine translation alone. Keep product names, numbers and code in Latin script.
+Text length changes by language, so avoid fixed-width text boxes and test every page in all three.
+Themes: light and dark
+A sun and moon toggle in the header. It defaults to the visitor's system setting, remembers their choice, and never flashes the wrong theme on load.
+Design both themes as equals, each with its own colour set (see Brand), rather than inverting one automatically.
+Check contrast to WCAG AA in each theme separately. Supply light and dark versions of the logo, diagrams and product screenshots.
+Visual directions
+Direction
+Look and feel
+Strength
+Risk
+A. Engineered calm (recommended)
+Light and dark neutrals, one electric accent, crisp sans-serif with monospace details, clean system diagrams
+Reads senior and technical; ages well
+Can feel cold without human photos of the team
+B. Warm intelligence
+Off-white, editorial serif headlines, real team photography, soft colour
+Approachable, trust-building with non-technical buyers
+Less "cutting-edge" signal for CTOs
+C. Bold futurist
+Dark mode, gradients, 3D and motion-heavy
+Eye-catching at first glance
+Looks like every AI startup; heavy and slow
+Signature moments (where the site becomes memorable)
+Live agent demo in the hero or right below it: visitors type a task ("qualify this lead") and watch a sandboxed agent plan and act step by step.
+Animated before-and-after workflow: a manual process with 9 steps collapses into an automated one with 3, plus a human approval step.
+ROI calculator: hours per week × team size × hourly cost gives estimated yearly savings, then offers to book a call to check it.
+AI readiness assessment: a 10-question quiz that returns a score and a short report, and captures the email for follow-up.
+Core components to design once and reuse: sticky header with the call-to-action button, language switcher and theme toggle, mega-menu for Services, service card, case-study card with metric, process stepper, pricing and engagement cards, FAQ accordion, testimonial, logo bar, end-of-page CTA band, booking modal.
+Core messaging and homepage outline
+The homepage tells one story in order: the problem, what we build, proof it works, how we work, and the next step. Visitors who scroll should never wonder what to do next.
+Hero options
+Option
+Headline
+Subhead
+1 (recommended)
+AI that runs your business, not just your demos.
+We design, build and run AI agents, automations and AI-native products for growing companies, with measurable results from the first sprint.
+2
+Your next 10 hires could be AI agents.
+Production-grade agents that handle sales, support and back-office work, with your team in control.
+3
+From manual work to autonomous workflows, in weeks.
+An applied-AI software house for teams that want results, not experiments.
+Hero CTAs: primary "Book a strategy call", secondary "See it in action" (scrolls to the demo).
+Homepage sections, in order
+Hero: headline, subhead, two CTAs, and a small proof line ("Trusted by teams in 6 countries" or a client-logo row, once true).
+Proof bar: client logos or 3 headline metrics from real projects.
+The problem: three common pains, e.g. manual work eating hours, AI pilots that never reach production, disconnected tools.
+What we build: cards for AI Agents, Automation, AI Engineering and Product Studio, each with one line and a link; a smaller row for Strategy, Data, Voice and Care.
+See it work: a live agent demo or a before-and-after workflow animation.
+Case studies: 3 cards, each with client type, problem, and one big metric.
+How we work: Discover → Launch → Build → Care, with the length of each step.
+Engagement models: Discover, Launch, Build, Care and Team with "starting from" prices.
+Why us: the six differentiators from Positioning, shown as short points with icons.
+Testimonials: 2–3 quotes with name, title, company and photo.
+Tech and partners: model providers, cloud, tools; plus security credentials.
+FAQ: cost, timelines, data security, who owns the code, what if AI gets it wrong.
+Final CTA band: "Find out what AI can do for your business in 30 minutes" with the booking button.
+Service page template (reuse for every service line)
+Hero: outcome-led headline, who it's for, CTA.
+Problems it solves (3).
+What we build: 4–6 concrete use cases.
+How it works: a simple diagram of the system.
+Related case study with a metric.
+Process and timeline for this service.
+"For technical teams" expandable block: stack, architecture, security.
+Pricing shape and the matching engagement model.
+FAQ for this service.
+CTA band.
+Trust, SEO and next steps
+Trust is the conversion bottleneck for an offshore AI agency, so proof and safety deserve their own pages, not a footer link.
+Trust signals to build
+Case studies with real numbers. Start with your own builds: AIVICO.AI, Skill2Success (website and LMS) and Creston Biz Portal, and run a discounted pilot for a first client in exchange for a named case study.
+A Security and AI governance page: data handling, NDAs, GDPR readiness, where models run, no training on client data, human-in-the-loop, and a code and IP ownership statement.
+Named team members with photos and LinkedIn links. Buyers trust people, not logos.
+Reviews on Clutch or GoodFirms, and partner badges (cloud and model providers) once earned.
+A clear "What happens after you book" note on the booking page.
+SEO structure
+One pillar page per service line, targeting intent terms such as "AI agent development company", "business process automation services", "RAG development" and "AI MVP development".
+Use-case pages under Solutions ("AI agent for lead qualification", "invoice processing automation"). These convert best because they match a specific problem.
+An insights blog built around buyer questions: cost, timelines, build vs buy, comparisons of tools and models.
+Free tools (ROI calculator, readiness quiz) as link-worthy lead magnets.
+Technical basics: schema markup for organisation, services, FAQ and articles; fast pages; clean URLs such as /services/ai-agents.
+Next steps
+☐ Lock the remaining decisions at the top of this brief
+☐ Logo and brand identity for AIVICO Tech, with AIVICO.AI visually distinct
+☐ Set "from" prices for each plan
+☐ Gather proof: project write-ups, metrics, testimonials, team photos
+☐ Low-fidelity wireframes: Home, a service page, a case study, booking
+☐ Write copy for Home and the four core service pages in English, then translate to Arabic and Urdu with native review
+☐ Visual design in the chosen direction, then build
+Open questions
+Proof: results for Skill2Success, AIVICO.AI and Creston Biz (learners, schools, users, time saved), and any client testimonials we can name.
+Industries: which 2–3 industries do you know best? They become the first Solutions pages.
+Team: beyond the two leaders, how many people are on the team, and should anyone else appear on the site?
+Pricing: are you comfortable showing "from" prices publicly, or would you prefer "pricing on request"?
+Platform and tools: what should the site be built on (Framer, Webflow, Next.js, WordPress), and which booking and CRM tools do you use?
+Arabic and Urdu audiences: who are they for? For example, Gulf buyers for Arabic and local Pakistani businesses for Urdu. This changes examples and emphasis, not just the translation.
+Translation: who will translate and review the Arabic and Urdu versions?
